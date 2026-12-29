@@ -1,0 +1,4 @@
+ E:\ollama\ollama.exe list
+ Turn on your VPN (needed for Telegram)
+ cd E:\openclaw-download
+.\openclaw.cmd gateway start

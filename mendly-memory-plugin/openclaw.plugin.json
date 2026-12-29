@@ -1,0 +1,22 @@
+{
+  "id": "mendly-memory",
+  "name": "Mendly Memory",
+  "description": "Deterministic cross-session user name, preference, and fact persistence across all sessions and channels.",
+  "contracts": {
+    "conversationAccess": [
+      "read"
+    ]
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean"
+      }
+    }
+  }
+}

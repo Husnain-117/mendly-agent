@@ -1,0 +1,11 @@
+{
+  "name": "mendly-memory",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic cross-session user memory & identity plugin for Mendly Personal Assistant",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}

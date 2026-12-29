@@ -1,0 +1,9 @@
+{
+  "name": "mendly-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mendly Personal Assistant (OpenClaw + Mendly Memory & WhatsApp Policy + Branded Control UI)",
+  "dependencies": {
+    "openclaw": "2026.12.20"
+  }
+}
